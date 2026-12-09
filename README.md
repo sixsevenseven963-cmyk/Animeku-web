@@ -1,19 +1,21 @@
-# Animeku-Web (Flask Scraper)
+# 🌸 Animeku-Web
 
-Source code web streaming anime sederhana berbasis Python (Flask). 
-Repo ini **hanya berisi kode**, bukan server/hosting. Silakan jalankan sendiri di VPS/laptop/HP.
+Source code web streaming anime sederhana berbasis Python (Flask). Hasil **reverse engineering** APK Animeku v1.0.10.
 
-## Fitur
-- Scrape anime terbaru dari sumber publik.
-- Search anime.
-- Baca detail + list episode.
-- **Streaming video** (via proxy Flask untuk bypass CORS).
-- Download MP4.
-- UI Responsive & ringan.
+> ⚠️ **Repo ini hanya berisi kode.** Tidak ada server/hosting. Jalankan sendiri di VPS/laptop/HP.
 
-## Cara Install & Jalankan
+## ✨ Fitur
 
-1. **Clone repo ini:**
+- 🔍 Scrape list anime terbaru
+- 🔎 Search anime
+- 📋 Detail + episode list
+- 🎬 Streaming video (via proxy Flask, bypass CORS)
+- ⬇️ Download MP4
+- 🎨 UI clean & ringan (tanpa animasi berat)
+
+## 🚀 Cara Install & Jalankan
+
+1. **Clone repo:**
    ```bash
-   git clone https://github.com/USERNAME/animeku-web.git
-   cd animeku-web
+   git clone https://github.com/sixsevenseven963-cmyk/Animeku-web.git
+   cd Animeku-web
